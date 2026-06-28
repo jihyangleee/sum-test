@@ -3,7 +3,7 @@
 all: sum-test
 
 sum-test: main.o sum.o
-	g++ -o sum-test main.0 sum.0 
+	g++ -o sum-test main.o sum.o 	
 
 main.o: sum.h main.cpp
 	g++ -c -o main.o main.cpp 
